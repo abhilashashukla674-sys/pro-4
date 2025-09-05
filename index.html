@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Teacher's Day — Rakesh Kalra Sir</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: #fff;
+      text-align: center;
+    }
+    .card {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 600px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      animation: fadeIn 1.5s ease;
+    }
+    h1 {
+      font-size: 32px;
+      margin: 0 0 10px;
+    }
+    p {
+      font-size: 18px;
+      margin: 5px 0;
+    }
+    .highlight {
+      font-size: 40px;
+      font-weight: bold;
+      color: #ffdf6c;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #ffdf6c;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Happy Teacher's Day 🎉</h1>
+    <p class="highlight">Rakesh Kalra Sir</p>
+    <p>Thank you for guiding us, inspiring us, and making learning a joy. 🙏</p>
+    <button onclick="playSurprise()">Click for a Surprise</button>
+    <p id="surprise" style="display:none; margin-top:15px; font-size:20px;">🎊 You are the best teacher ever! 🎊</p>
+  </div>
+
+  <script>
+    function playSurprise() {
+      document.getElementById('surprise').style.display = 'block';
+      alert("Happy Teacher's Day, Rakesh Kalra Sir!");
+    }
+  </script>
+</body>
+</html>
